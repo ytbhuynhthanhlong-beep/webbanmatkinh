@@ -1,0 +1,530 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.top {
+    margin-top: 20px;
+    gap: 50px;
+}
+.name {
+    font-family: "Bungee", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+.mid {
+    display: block;
+    text-align: center;
+}
+.search {
+    display: flex;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 530px;
+    justify-content: space-between;
+}
+.search input{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+}  
+.search__icon {
+    background-color: black;
+    border: none;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+.search__icon i {
+    color: #fff;
+    font-size: 16px;
+}
+.hotline {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.hotline__icon {
+    border: 2px solid black;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.hotline__text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 8px;
+}
+.catalog {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:8px;
+    cursor: pointer;
+}
+.catalog__icon {
+    border: 2px solid black;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    gap: 5px;
+}
+.login a{
+    text-decoration: none;
+    color: black;
+}
+.navbar {
+    width: 100%; 
+    height: 70px;
+    margin-top: 10px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar__list {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    cursor: pointer;
+}
+.navbar__list-item {
+    list-style: none;
+    color: #ffff;
+    font-size: 18px;
+    position: relative;
+}
+
+.features {
+    justify-content: space-around;
+    align-items: center;
+    background: #f2f2f2;
+    padding: 40px 0;
+    text-align: center;
+    
+}
+.features__item{
+    width: 30%;
+    
+}
+.features__item-tittle{
+    font-size: 22px;
+    font-weight: 700;
+    color: #666;
+    margin-bottom: 10px;
+}
+.features__item-desc {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+.features__item a{
+    text-decoration: none;
+    font-size: 14px;
+    color: #666;
+    text-decoration: none;
+    cursor: pointer;
+}
+.feature-item a:hover {
+    color: #000;
+}
+.banner img {
+    width: 100%;   
+    display: block;
+    cursor: pointer;
+}
+.glasses_best_saler {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #66666b;
+    font-weight: bold;
+    text-align: center;
+}
+.glasses_girl {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #66666b;
+    font-weight: bold;
+    text-align: center;
+}
+.product__item-image {
+    padding-top: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.img-main,.img-hover {
+    width: 100%;
+    display: block;
+    border: 1px dashed #3333;
+
+}
+.img-hover {
+    position: absolute;
+    top: 20px;
+    opacity: 0;
+    transition: 0.4s;
+}
+.product__item:hover .img-hover {
+    opacity: 1;
+}
+
+.product__item:hover .img-main {
+    opacity: 0;
+}
+.product__item-price,.product__item-title{
+    width: 100%;
+}
+.product__item-price {
+    font-weight: bold;
+}
+
+.navbar__list-item:hover {
+    color: #f8bbbb;
+}
+.drop-box{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 1000px;
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+.navbar__list-item:hover .drop-box{
+    opacity: 1;
+    visibility: visible;
+}
+.mega-menu{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+.menu-column{
+    flex: 1;
+}
+.brand-column{
+    flex: 1.8;
+}
+.menu-column h3{
+    font-size: 16px;
+    margin-bottom: 18px;
+    color: #0056b3;
+}
+.menu-column ul li{
+    font-size: 14px;
+    margin-bottom: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+.brand-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px 18px;
+}
+.brand-grid span{
+    font-size: 13px;
+    font-weight: 700;
+    color: #666;
+}
+
+.li-do {
+    margin-top: 10px;
+    width: 100%;
+}
+.description {
+    background-color: #f5f5f5;
+    border: 1px;
+    border-radius: 10px;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+
+}
+h3 {
+    padding-left:10px ;
+    padding-top:20px ;
+    color: #666666;
+}
+.info {
+    border-right:1px solid #cfcfcf ;
+}
+.store-system {
+    border-right:1px solid #cfcfcf ;
+}
+.policy {
+    border-right:1px solid #cfcfcf;
+}
+.description a {
+    margin-top: 20px;
+    padding-left:12px ;
+    color: #333;
+    text-decoration: none;
+    font-size:18px ;
+}
+.store-system a {
+    display: block;
+    margin-top: 20px;
+    padding-left:12px ;
+    color: #333;
+    text-decoration: none;
+    font-size:18px ;
+}
+.policy a {
+    display: block;
+    margin-top: 20px;
+    padding-left:12px ;
+    color: #333;
+    text-decoration: none;
+    font-size:18px ;
+}
+.about-us a {
+    display: block;
+    margin-top: 20px;
+    padding-left:12px ;
+    color: #333;
+    text-decoration: none;
+    font-size:18px ;
+}
+.mobile-logo{
+    display: none;
+}
+.shopping-bag {
+    display: none;
+}
+.mobile-search {
+    display: none;
+}
+.navbar-mobile {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    .container {
+        display: none;
+    }
+    .xmark {
+        padding: 15px;
+        border: 2px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        transform: translateX(-100%);
+        background-color: black;
+    }
+    .xmark i {
+        color: white;
+        font-size: 10px;
+    }
+    .navbar-mobile.responsive {
+        transform: translateX(0);
+        transition: 0.5s ease;
+    }
+    .overflow.overlay {
+        display: block;
+
+    }
+    .overflow {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0,0,0,0.5);
+        display: none;
+        z-index: 999;
+    }
+    .navbar-mobile {
+        background-color: white;
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 60%;
+        height: 100vh;
+        position: fixed;
+        z-index: 1000;
+        display: block;
+        transform: translateX(150%);
+        transition: 0.5s ease;
+    }
+    .navbar-mobile ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar-mobile ul li {
+        padding: 10px ;
+        border-top: 2px solid black;
+        width: 100%;
+        text-align: center;
+    }
+    .navbar-mobile ul li:last-of-type {
+        border-bottom: 2px solid black;
+    }
+    .navbar-mobile ul li a{
+        display: flex;
+        justify-content: space-between;
+        text-decoration: none;
+        color: black;
+    }
+    .mobile-search{
+        display: block;
+        position: relative;
+        margin-left: 9px;
+    }
+    .mobile-search input {
+        font-size: 10px;
+        padding: 10px;
+        width: 200px;
+        border-radius: 10px;
+    }
+    .mobile-icon-search {
+        position: absolute;
+        top: 8px;
+        right: 5px;
+    }
+    .mobile-icon-search i {
+        color: black;
+
+    }
+    .mobile-logo {
+        display: block;
+        font-family: "Bungee", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        color: white;
+    }
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .thong-tin-lien-he {
+        position: absolute;
+        border: 2px solid black;
+        bottom: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .mobile-logo a {
+        text-decoration: none;
+        color: white;
+    }
+    .navbar {
+        margin-top: 0;
+        position: relative;
+    }
+    .shopping-bag {
+        display: block;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        right: 70px;
+        width: 30px;
+        height: 30px;
+        border: 2px solid white;
+        border-radius: 50%;
+    }
+    .shopping-bag i {
+        color: white;
+    }
+    .icon-bar {
+        color: white;
+    }
+    .icon-bars {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        right: 20px;
+        width: 30px;
+        height: 30px;
+        border: 2px solid white;
+        border-radius: 50%;
+    }
+    .navbar__list {
+        display: none;
+    }
+    .description {
+    background-color: #f5f5f5;
+    border: 1px;
+    border-radius: 10px;
+    }
+    .info {
+        display: flex;
+        flex-direction: column;
+        border-right:1px solid #cfcfcf;
+    }
+    h3 {
+        padding-left:10px ;
+        padding-top:20px ;
+        color: #666666;
+        font-size: 15px;
+    }
+    .store-system {
+        border-right:1px solid #cfcfcf;
+    }
+    .policy {
+        border-right:1px solid #cfcfcf ;
+    }
+    .description a {
+        margin-top: 20px;
+        padding-left:12px ;
+        color: #333;
+        text-decoration: none;
+        font-size:10px ;
+    }
+    .store-system a {
+        display: block;
+        margin-top: 20px;
+        padding-left:12px ;
+        color: #333;
+        text-decoration: none;
+        font-size:10px ;
+    }
+    .policy a {
+        display: block;
+        margin-top: 20px;
+        padding-left:12px ;
+        color: #333;
+        text-decoration: none;
+        font-size:10px ;
+    }
+    .about-us a {
+        display: block;
+        margin-top: 20px;
+        padding-left:12px ;
+        color: #333;
+        text-decoration: none;
+        font-size:10px ;
+    }
+}
